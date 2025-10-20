@@ -43,7 +43,7 @@ const operations = [
     icon: Stamp,
   },
   {
-    title: "Autorisation de quitter le territoire – Agences",
+    title: "Autorisation de quitter le territoire ",
     description:
       "Délivrance d’une autorisation administrative permettant la sortie du véhicule du territoire national.",
     icon: FileText,

@@ -5,10 +5,7 @@ import "./globals.css";
 
 
 
-// ⬇️ import provider + inset from shadcn/ui
-import { SidebarInset, SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
-import { AppSidebar } from "./components/Sidebar";
-import Header from "./components/Header";
+
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });

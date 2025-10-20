@@ -27,7 +27,7 @@ export const DEMANDES: Demande[] = [
     {
       id: "doc_1",
       refDossier: "SOFAC-25-00152",
-      typeCredit: "Crédit LOA",
+      typeCredit: "Crédit personnel",
       montantDemande: 210000,
       dureeMois: 48,
       echeanceMensuelleEstimee: 4800,
