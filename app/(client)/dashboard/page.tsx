@@ -141,7 +141,7 @@ export default function DashboardPage() {
       {/* Main sections */}
       <div className="grid gap-4 md:gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
         {/* Demandes récentes + donut */}
-        <section className="rounded-xl bg-white p-4 md:p-6 lg:col-span-2">
+        <section className="rounded-xl bg-white p-4 md:p-2 lg:col-span-2">
           <SectionHeader title="Demandes récentes" href="/mes-demandes" />
           <div className="grid gap-4 md:grid-cols-2">
             <div className="grid gap-3">

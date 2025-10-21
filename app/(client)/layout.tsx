@@ -29,7 +29,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Header/>
         <ChatBotModal /> 
        
-      <main className="p-12"  >{children}</main>
+      <main className="p-4"  >{children}</main>
       </SidebarInset>
 
      
